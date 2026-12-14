@@ -1,0 +1,25 @@
+{
+  "id": 23318918,
+  "title": "Correlation laws and identifiability of multiplicative functions on quadratic traces",
+  "author": "Pouly, Brice",
+  "doi": "10.5281/zenodo.23318918",
+  "conceptdoi": "10.5281/zenodo.23318917",
+  "publication_date": "2026-10-12",
+  "license": "cc-by-4.0",
+  "files": [
+    {
+      "filename": "N4_correlation_laws_publication.zip",
+      "url": "https://zenodo.org/api/records/23318918/files/N4_correlation_laws_publication.zip/content",
+      "size": 650750,
+      "checksum": "md5:f68000930154a79eefcb576c077b77f1",
+      "sha256": "d67af85450d3c16dc621112444741ea1ef9d5ebd617f8131d6f957a5cea037e0"
+    },
+    {
+      "filename": "N4_correlation_laws_publication_en.pdf",
+      "url": "https://zenodo.org/api/records/23318918/files/N4_correlation_laws_publication_en.pdf/content",
+      "size": 544052,
+      "checksum": "md5:5497f47e74b8fc57f427ebfea9276c9a",
+      "sha256": "937b7149df82fb3db1db87101bdeb7d1ba62ed52fe84d1b193e9de4ab1cc7258"
+    }
+  ]
+}

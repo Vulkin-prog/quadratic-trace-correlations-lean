@@ -1,0 +1,384 @@
+[
+  {
+    "env": "theorem",
+    "source": "N4_correlation_laws_publication/sections/01_introduction.tex",
+    "start": 62,
+    "end": 66,
+    "labels": [
+      "thm:inverse"
+    ],
+    "caption": "Second-order ambiguity and fourth-order reconstruction",
+    "refs": [
+      "cor:dyadic"
+    ],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 3,
+    "number": "Theorem 1.1",
+    "sha256": "b2fd3b89fb4ae8d793bc8fa1ef49a4128cf37ff701fe68d96abf787169636d94"
+  },
+  {
+    "env": "theorem",
+    "source": "N4_correlation_laws_publication/sections/01_introduction.tex",
+    "start": 70,
+    "end": 80,
+    "labels": [
+      "thm:horizon"
+    ],
+    "caption": "A complete finite window can be ambiguous",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 4,
+    "number": "Theorem 1.2",
+    "sha256": "5326e7c315629a4f067d839eb882dee5ee02e9c20de5d78eb9ab314f44fef708"
+  },
+  {
+    "env": "theorem",
+    "source": "N4_correlation_laws_publication/sections/01_introduction.tex",
+    "start": 90,
+    "end": 100,
+    "labels": [
+      "thm:selector-intro",
+      "eq:selector-intro"
+    ],
+    "caption": "Continuous selection of normal factors",
+    "refs": [
+      "eq:finite-bound"
+    ],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 4,
+    "number": "Theorem 1.3",
+    "sha256": "601b99019918addbaf781594db3acf6207e1f8717e1f9faae84eca25496e5b74"
+  },
+  {
+    "env": "lemma",
+    "source": "N4_correlation_laws_publication/sections/02_local.tex",
+    "start": 6,
+    "end": 13,
+    "labels": [
+      "lem:tail",
+      "eq:tail"
+    ],
+    "caption": "A tail bound in the observation variable",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 6,
+    "number": "Lemma 2.1",
+    "sha256": "6446db8c09baa96c8331e3d6e12ea994b06cd631c893284c789f86539b475ab4"
+  },
+  {
+    "env": "lemma",
+    "source": "N4_correlation_laws_publication/sections/02_local.tex",
+    "start": 30,
+    "end": 40,
+    "labels": [
+      "lem:layers",
+      "eq:orthogonal",
+      "eq:completion-expansion"
+    ],
+    "caption": "Conditional orthogonality of layers",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 7,
+    "number": "Lemma 2.2",
+    "sha256": "ab8849acef8f4650ffc4db5e9310a8d4b93d9f5d75e0dd4d989c75f530f98452"
+  },
+  {
+    "env": "proposition",
+    "source": "N4_correlation_laws_publication/sections/03_pairs.tex",
+    "start": 9,
+    "end": 25,
+    "labels": [
+      "prop:energies",
+      "eq:energy-product"
+    ],
+    "caption": "Local energy factors",
+    "refs": [
+      "eq:energy"
+    ],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 8,
+    "number": "Proposition 3.1",
+    "sha256": "0fb2ffa76ace6587f148c83cd4720967210c47fc1821ddbcda1bad2b301d3040"
+  },
+  {
+    "env": "proposition",
+    "source": "N4_correlation_laws_publication/sections/03_pairs.tex",
+    "start": 85,
+    "end": 100,
+    "labels": [
+      "prop:ratios",
+      "eq:ratio2",
+      "eq:ratio3",
+      "eq:ratioq",
+      "eq:pair-separation"
+    ],
+    "caption": "Energy ratios for summable sign changes",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 10,
+    "number": "Proposition 3.2",
+    "sha256": "880f9f5b82bf4664444eecb4129075429335c09ab5e73ae2947f7f37fa6fa8f2"
+  },
+  {
+    "env": "proposition",
+    "source": "N4_correlation_laws_publication/sections/03_pairs.tex",
+    "start": 127,
+    "end": 133,
+    "labels": [
+      "prop:finite17"
+    ],
+    "caption": "Finite comparison for the pair at seventeen",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 11,
+    "number": "Proposition 3.3",
+    "sha256": "9dee53c12adce77ef97e07a5aef5876b63afe24bddd374ab1ee27f709c659954"
+  },
+  {
+    "env": "lemma",
+    "source": "N4_correlation_laws_publication/sections/04_four.tex",
+    "start": 16,
+    "end": 24,
+    "labels": [
+      "lem:quartic",
+      "eq:quartic-formula"
+    ],
+    "caption": "The local fourth-order formula",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 12,
+    "number": "Lemma 4.1",
+    "sha256": "f8e8a6695168f92198ff9b279e0b2f1c24e294349c475ded067f01d4f104a020"
+  },
+  {
+    "env": "proposition",
+    "source": "N4_correlation_laws_publication/sections/04_four.tex",
+    "start": 97,
+    "end": 108,
+    "labels": [
+      "prop:isolate-four",
+      "eq:isolated-four",
+      "eq:isolation-error"
+    ],
+    "caption": "Isolation of the fourth-order signal",
+    "refs": [
+      "eq:small-primes"
+    ],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 13,
+    "number": "Proposition 4.2",
+    "sha256": "b352b4c3928b8acada4f512e50f0122d14015952fa2fcc2ae89e3bdae1ad6058"
+  },
+  {
+    "env": "corollary",
+    "source": "N4_correlation_laws_publication/sections/04_four.tex",
+    "start": 151,
+    "end": 153,
+    "labels": [
+      "cor:dyadic"
+    ],
+    "caption": "No additional quadratic ambiguity at two",
+    "refs": [
+      "eq:theta"
+    ],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 15,
+    "number": "Corollary 4.3",
+    "sha256": "533346569869662e33049f17e645e4373971c25c475633779505da6484f38cb7"
+  },
+  {
+    "env": "lemma",
+    "source": "N4_correlation_laws_publication/sections/05_horizon.tex",
+    "start": 9,
+    "end": 11,
+    "labels": [
+      "lem:collision"
+    ],
+    "caption": "No triple root collision in a short three-trace window",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 16,
+    "number": "Lemma 5.1",
+    "sha256": "c9f42645fc6b72199e6f119af79a096bb0cc0f7db8f4d079837a19cb917fe280"
+  },
+  {
+    "env": "proposition",
+    "source": "N4_correlation_laws_publication/sections/05_horizon.tex",
+    "start": 83,
+    "end": 98,
+    "labels": [
+      "prop:bern-window",
+      "eq:TV-window"
+    ],
+    "caption": "A conductor-dependent Bernoulli window",
+    "refs": [
+      "eq:separated-regime"
+    ],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 18,
+    "number": "Proposition 5.2",
+    "sha256": "d9cd51023f5f57cfe164d8b45e0997e525b65c72039edd7bc2976fd51bb44d50"
+  },
+  {
+    "env": "lemma",
+    "source": "N4_correlation_laws_publication/sections/06_masking.tex",
+    "start": 29,
+    "end": 39,
+    "labels": [
+      "lem:multiplicity",
+      "eq:fixed-multiplicity",
+      "eq:moving-multiplicity"
+    ],
+    "caption": "Square-class multiplicities",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 20,
+    "number": "Lemma 6.1",
+    "sha256": "548fbeb7385bca86b1f8b71ebb554967d0d7a898ac8ee224e068af710c1f0232"
+  },
+  {
+    "env": "theorem",
+    "source": "N4_correlation_laws_publication/sections/06_masking.tex",
+    "start": 135,
+    "end": 142,
+    "labels": [
+      "thm:random-factor",
+      "eq:random-coupling"
+    ],
+    "caption": "Almost-sure factorization and fixed progressions",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 23,
+    "number": "Theorem 6.2",
+    "sha256": "4c2ed8439934aba961e9461819ed64cd311bd2d73772ecf3ef64521d558aa5be"
+  },
+  {
+    "env": "proposition",
+    "source": "N4_correlation_laws_publication/sections/06_masking.tex",
+    "start": 157,
+    "end": 159,
+    "labels": [
+      "prop:random-moving"
+    ],
+    "caption": "A prescribed increasing horizon in the probabilistic construction",
+    "refs": [
+      "thm:random-factor",
+      "eq:random-coupling"
+    ],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 23,
+    "number": "Proposition 6.3",
+    "sha256": "c367bee4317d5650f2c1bf2994ef33131ab66d8e0db65b81211540f4596f449d"
+  },
+  {
+    "env": "lemma",
+    "source": "N4_correlation_laws_publication/sections/07_selection.tex",
+    "start": 19,
+    "end": 25,
+    "labels": [
+      "lem:normalizer"
+    ],
+    "caption": "Uniform normalization",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 24,
+    "number": "Lemma 7.1",
+    "sha256": "62bd07994d5f63cfe01396807bc2c5ca0f6dadf197ae8162acc814487aeab6a8"
+  },
+  {
+    "env": "lemma",
+    "source": "N4_correlation_laws_publication/sections/07_selection.tex",
+    "start": 80,
+    "end": 87,
+    "labels": [
+      "lem:selector-drift",
+      "eq:potential-bound"
+    ],
+    "caption": "Summable drift",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 25,
+    "number": "Lemma 7.2",
+    "sha256": "40190254bf9206ba95dd31e6599d4da8508e56d409a931637d491a441a94aade"
+  },
+  {
+    "env": "theorem",
+    "source": "N4_correlation_laws_publication/sections/07_selection.tex",
+    "start": 110,
+    "end": 120,
+    "labels": [
+      "thm:finite-selector",
+      "eq:finite-bound"
+    ],
+    "caption": "Uniform finite coupling bound",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 26,
+    "number": "Theorem 7.3",
+    "sha256": "96ad2ff26cb383f1c186f88d79c1e796661ca2895c6aa521cf9e365204ff806c"
+  },
+  {
+    "env": "corollary",
+    "source": "N4_correlation_laws_publication/sections/07_selection.tex",
+    "start": 141,
+    "end": 149,
+    "labels": [
+      "cor:selector-moving"
+    ],
+    "caption": "The same selection at all slowly growing horizons",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 27,
+    "number": "Corollary 7.4",
+    "sha256": "ec8507a867c72a655710d4b62537c146e2fd33c4b89492db7ec80eb4fa0b46d1"
+  },
+  {
+    "env": "proposition",
+    "source": "N4_correlation_laws_publication/sections/08_information.tex",
+    "start": 11,
+    "end": 13,
+    "labels": [
+      "prop:cluster"
+    ],
+    "caption": "Preservation of product word laws and their subsequential limits",
+    "refs": [
+      "thm:random-factor",
+      "thm:finite-selector"
+    ],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 28,
+    "number": "Proposition 8.1",
+    "sha256": "8e11d4e940c3b2dca52c646ca87b4ce59228cd8ea233f81ea7326aca22104ba4"
+  },
+  {
+    "env": "proposition",
+    "source": "N4_correlation_laws_publication/sections/08_information.tex",
+    "start": 88,
+    "end": 98,
+    "labels": [
+      "prop:coset",
+      "eq:uniform-coset"
+    ],
+    "caption": "A common normal coset",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 30,
+    "number": "Proposition 8.2",
+    "sha256": "2301bf436e27eb996f943d15382d8f285683af652cafef051738c35f4a013763"
+  },
+  {
+    "env": "corollary",
+    "source": "N4_correlation_laws_publication/sections/08_information.tex",
+    "start": 124,
+    "end": 131,
+    "labels": [
+      "cor:compact"
+    ],
+    "caption": "Uniform normality does not restrict products",
+    "refs": [],
+    "pdf": "N4_correlation_laws_publication_en.pdf",
+    "page": 31,
+    "number": "Corollary 8.3",
+    "sha256": "b8ee72d79d5c11e806520c1264ed6438c12876e66b060042eb7cf18b94b440db"
+  }
+]
