@@ -1,0 +1,3389 @@
+{
+  "TraceCorrelations.Binary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.D": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.F": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.G": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.Label": {
+    "axioms": [],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "abbrev"
+  },
+  "TraceCorrelations.Normal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.Results.active_obs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.batch_covers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.batch_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.batch_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.bill_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.both_normal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.branch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.cast_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.cast_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.cast_table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.charge_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.cluster_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.conditional_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.continuous_selection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.cost_children": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.coupling_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.coupling_isometry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.coupling_second": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.cube_root_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.delayed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.discrepancy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.divided_pair": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.divisor_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.dyadic_classes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.dyadic_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.dyadic_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.elim_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.elim_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.elim_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.enclosing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.energy_children": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.energy_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.error_le_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.error_recode": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.escaped": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.exact_ticket": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.execute_correct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.expand_residual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.factors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.faster": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.fibre_rankin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.finite_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.finite_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.finite_use": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.first_use": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.fixed_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.fixed_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.honored": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.in_pool": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.input_of_joint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.joint_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.joint_of_input": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.joint_second": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.law_recode": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.mask_decompose": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.mask_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.mass_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.moving_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.moving_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.mult_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.mult_envelope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.mult_rankin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.no_drift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.no_triple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.normalized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.obs_ok": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.orthogonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.padded_binary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.parseval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.pool_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.pool_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.power_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.probes_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.rankin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.realized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.sample_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.second_use": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.settled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.shell_injective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.short_table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.sign_binary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.sign_flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.sign_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.sign_source": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.small_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.subpower_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.subpower_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.tends_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.tests": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.tree_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.tree_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.triple_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.triple_dvd": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.triple_span": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.uniform_normalization": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.uniform_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.value_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.walsh_delta": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.width": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.word_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.xor_cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Results.xor_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "Solution.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.Source": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.active_obs": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Oracle.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.active_reach": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Oracle.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.actual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.agree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.agree_all": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Oracle.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.at_opening": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.atom_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Limits.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.batch": {
+    "axioms": [],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.batch_covers": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Realized.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.batch_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Realized.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.batch_square": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Realized.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.bill": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.bill_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.bill_children": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.bill_congr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Oracle.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.block_charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Energy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.blocks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.blocks_expand": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.both_normal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Limits.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.box_blocks": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.box_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.box_tensor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.branch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Branch.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.budget_eventual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/LogCosts.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cast_box": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rational.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cast_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rational.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cast_divisor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rational.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cast_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rational.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cast_gram": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rational.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cast_other": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rational.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cast_sign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rational.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cast_table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rational.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cast_tree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rational.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cast_word": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rational.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.ceiling_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Uniform.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.charge_limit": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rates.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.charged": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Realized.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.chargedSet": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.chosen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.chosen_binary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Choice.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cls": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.cluster_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Cluster.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.combine_charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Prefixes.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.conditional_energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Full.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.continuous_selection": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Cluster.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.coord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.coord_value": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.cost_children": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Choice.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cost_congr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Oracle.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.count_levels": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/LogCosts.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.coupling": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.coupling_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Limits.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.coupling_isometry": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Laws.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.coupling_second": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Limits.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cs_cube": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Walsh.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cube": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.cube_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Walsh.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.cube_root_window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Window.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.d_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Masks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.decideNext": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.delayed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Branch.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.discrepancy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Discrepancy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.divided_pair": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Elimination.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.divisor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.divisor_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Finite.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.divisor_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.dyadic_classes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Prefixes.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.dyadic_estimate": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Uniform.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.dyadic_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Gap.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.dyadic_prefix": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Prefixes.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.elim": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.elim_dvd": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Elimination.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.elim_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Elimination.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.elim_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Elimination.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.elim_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Elimination.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.empirical": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.enclosing": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Finite.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.energy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.energy_children": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.energy_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Energy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.errorTV": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.error_le_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Full.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.error_recode": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Laws.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.escaped": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Collision.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.eventually_agree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Cluster.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.exact_ticket": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Finite.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.execute": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.execute_correct": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Program.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.expand_atom": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Discrepancy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.expand_residual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Discrepancy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.factor_count": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Support.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.factors": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Choice.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.fair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.faster": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Oracle.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.fee": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.fee_children": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Choice.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.fee_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.fibre_rankin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rankin.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.finite_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Finite.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.finite_uniform": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Full.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.finite_use": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Oracle.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.first_use": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "TraceCorrelations/Program.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.fits": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.fixed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.fixed_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Uniform.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.fixed_succ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Branch.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.fixed_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Multiplicity.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.flipAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.flip_binary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.fourth_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rates.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.frozen": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Choice.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.gram": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.gram_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Branch.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.honored": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Choice.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.horizon_batch": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Realized.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.in_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Energy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.in_pool": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Support.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.input_of_joint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Cluster.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.joint": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.joint_first": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Limits.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.joint_of_input": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Cluster.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.joint_second": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Limits.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.law_recode": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Laws.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.liftQ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.log_power_small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/LogCosts.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.mask_decompose": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Masks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.mask_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Masks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.mask_on": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.mask_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Masks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.mass_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Limits.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.mem_mask": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Masks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.moving_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Full.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.moving_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Multiplicity.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.mult": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.mult_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Multiplicity.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.mult_envelope": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/LogCosts.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.mult_rankin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rankin.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.no_drift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Choice.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.no_triple": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Window.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.normalized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Energy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.obs": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.obs_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Gap.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.obs_ok": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Masks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.odd_support": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Masks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.one_column": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Discrepancy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.opening": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.opening_ge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.orthogonal": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Walsh.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.other": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.other_binary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.padded": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.padded_binary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Program.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.paid_delay": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Finite.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.paid_power": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rates.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.parseval": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Walsh.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.peek": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.peek_binary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Program.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.point": {
+    "axioms": [],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.point_le": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Gap.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.polylog_sublinear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/LogCosts.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.pool": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.pool_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Support.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.pool_size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Support.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.power_absorb": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rates.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.power_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Multiplicity.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.powers_cost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rates.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.probes": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.probes_card": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Energy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.probes_nonempty": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Energy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.qBox": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.qCost": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.qDivisor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.qEnergy": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.qGram": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.qOther": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.qSign": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.qTable": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.qToll": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.qTree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.qWord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.query": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.rankin": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rankin.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.rankin_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Rankin.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.reach": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.realized": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Realized.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.reserve": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.reserve_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.reserves": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.residual": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.root_shift": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Window.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.row": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.row_charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Energy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.sample": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.sample_total": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Discrepancy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.second_use": {
+    "axioms": [
+      "propext"
+    ],
+    "file": "TraceCorrelations/Program.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.settled": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Branch.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.shell_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Gap.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.shell_injective": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Gap.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.short_table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Collision.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.signAt": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.sign_binary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.sign_flip": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.sign_prime": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.sign_source": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.size": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.size_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Walsh.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.small": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.small_fibre": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Support.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.sorted_three": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Window.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.source_one": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Oracle.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.split_class": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Branch.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.square_gap": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Gap.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.subpower_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Uniform.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.subpower_windows": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Multiplicity.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.table": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.table_binary": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Choice.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.table_congr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Oracle.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.table_succ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Choice.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.tends_zero": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Limits.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.tensor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.tests": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.toll": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.toll_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Tickets.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.top_charge": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Prefixes.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.tree": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.tree_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.tree_congr": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.tree_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.tree_pair": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.tree_succ": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.tree_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.tree_tensor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Blocks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.triple": {
+    "axioms": [],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.triple_bounds": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Collision.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.triple_dvd": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Collision.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.triple_span": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Collision.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.tv": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.tvOne": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.tv_nonneg": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Finite.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.unchanged": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Choice.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.uniform_normalization": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Full.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.uniform_selector": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Uniform.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.unit_iff": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.unit_sq": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.value": {
+    "axioms": [
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.value_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Masks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.walsh": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.walsh_bilinear": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Walsh.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.walsh_delta": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Walsh.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.walsh_factor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Walsh.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.walsh_symm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Walsh.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.width": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Masks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.win": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Masks.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.window": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.word": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.word_mul": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Laws.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.word_ok": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Source.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.workFactor": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.work_bound": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Finite.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.work_pos": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Energy.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.xorWord": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  },
+  "TraceCorrelations.xor_cancel": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Laws.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.xor_closed": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Laws.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.xor_comm": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Laws.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.xor_mem": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Laws.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.xor_sum": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Laws.lean",
+    "kind": "theorem"
+  },
+  "TraceCorrelations.zeros": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "file": "TraceCorrelations/Model.lean",
+    "kind": "def"
+  }
+}

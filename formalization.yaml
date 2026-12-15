@@ -1,0 +1,69 @@
+version: v0.4
+project:
+  name: Continuous normal factors on three quadratic traces
+  description: Explicit uniform selection with exact rational decisions, power-log horizons, elementary
+    square-class multiplicity, improved root collision range and joint subsequential limits.
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  responsible_maintainers:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  - math.PR
+  - math.DS
+sources:
+- title: Correlation laws and identifiability of multiplicative functions on quadratic traces
+  authors:
+  - name: Brice Pouly
+    github: Vulkin-prog
+    orcid: 0009-0008-8491-2467
+  id: https://doi.org/10.5281/zenodo.23318918
+  type: paper
+  relationship: formalizes
+  location: Theorem 1.3, Lemmas 5.1, 6.1, 7.1 and Proposition 8.1. New finite and moving bounds for alternative
+    selectors.
+  note: Partial. The structured inverse problem, finite-conductor construction and almost-sure factorization
+    are outside the main proof.
+  license: CC-BY-4.0
+automation:
+  methods:
+  - method: agent
+    framework: Codex
+    models:
+    - OpenAI GPT-6
+    tool_setup: Lean v4.37.0-rc2 with Mathlib at 0c200c9b54fe785fbaeea52be8f47c60245788bc. Source comparison,
+      proof construction and local replay.
+    prompting_notes: Check both calendars and the exact executable rational oracle. Recover normality,
+      prescribed factorizations and uniform rates from the finite estimates.
+  notes: The formalization was developed with AI assistance at the author’s request. Author and maintainer
+    metadata identify the project owner. No personal verification of every proof by the author is claimed.
+review:
+  status: agent-reviewed
+  notes: See docs/findings.md for the precise correspondence and limitations.
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  scope: The proof development and Solution. Deliberate statement holes occur only in Challenge and are
+    all named in comparator.json.
+fidelity:
+  divergences:
+  - Origins start at zero in Lean and represent integers starting at two. Words are finite sets of negative
+    coordinates.
+  - The prescribed initial array is padded by positive signs in the program. Every external query is
+    restricted to a finite prime cylinder.
+  - Both calendars reserve their full cost before activation. The delayed one recalculates multiplicity
+    with previously fixed primes included.
+  - The rational implementation is proved equal to the real selector. Execution examples use ordinary
+    Lean evaluation and are separate from proof checking.
+  - The subsequence theorem applies to any triple whose coupling error vanishes, without independence
+    or convergence of the input.

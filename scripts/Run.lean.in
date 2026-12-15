@@ -1,0 +1,23 @@
+import TraceCorrelations.Program
+
+/-! Reproduce the first prime decision on all input cylinders. -/
+open TraceCorrelations
+
+def bits (i p : ℕ) := i.testBit ([2,3,5,7,11].idxOf p)
+
+def firstChecks : IO Unit := do
+  for i in [:32] do
+    let r := execute true ∅ (fun _ => false) (bits i) 2
+    let y : ℚ := if bits i 2 then -1 else 1
+    let equalWords := !(bits i 2) && !(bits i 7) && (bits i 3 == bits i 11)
+    let f : ℚ := if equalWords then -1 else 1
+    unless r == (f,y*f) do
+      throw (IO.userError s!"failed at cylinder {i} with {r}")
+    for x in [false, true] do
+      let s := execute true {2} (fun _ => x) (bits i) 2
+      let g : ℚ := if x then -1 else 1
+      unless s == (g,y*g) do
+        throw (IO.userError s!"failed prescription {x} at cylinder {i} with {s}")
+  IO.println "32 oracle cylinders checked, free and with each of the two prescriptions at 2."
+
+#eval firstChecks

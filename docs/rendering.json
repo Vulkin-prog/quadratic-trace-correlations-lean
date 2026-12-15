@@ -1,0 +1,9 @@
+{
+  "tool": "https://github.com/PalomarRegistry/verso/tree/822fb5789080d95bd20302e90cea438d1c2af396",
+  "statement_sha256": "e3db8c080d0c81e1d30eb72157248abcf8cc6c5eb3abbe251ed96954d1ced518",
+  "scope": "Local literate and HTML build using Palomar’s merged manifest and trusted Lakefile. Checks presence of all selected theorem names and raw file sizes. The server rendering, sanitization and notation audit remain independent.",
+  "statements_found": 103,
+  "file_count": 223,
+  "largest_bytes": 2145353,
+  "maximum_per_file": 8388608
+}
